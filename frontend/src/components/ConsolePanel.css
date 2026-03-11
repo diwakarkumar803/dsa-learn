@@ -1,0 +1,114 @@
+.console-panel {
+  flex-shrink: 0;
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border);
+  max-height: 200px;
+  display: flex;
+  flex-direction: column;
+  transition: max-height 0.2s ease;
+}
+
+.console-panel.collapsed {
+  max-height: 36px;
+}
+
+.console-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  height: 36px;
+  flex-shrink: 0;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+}
+
+.console-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.console-running {
+  font-size: 11px;
+  color: var(--warning);
+  font-style: italic;
+}
+
+.console-exit-code {
+  font-size: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--error);
+  background: var(--error-dim);
+  padding: 1px 6px;
+  border-radius: 3px;
+}
+
+.console-timeout {
+  font-size: 10px;
+  color: var(--warning);
+  background: var(--warning-dim);
+  padding: 1px 6px;
+  border-radius: 3px;
+}
+
+.console-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.console-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s;
+}
+.console-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.console-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 14px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+}
+
+.console-stdout {
+  color: #a8e6cf;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.console-stderr {
+  color: var(--error);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.console-line {
+  line-height: 1.6;
+}
+
+.console-muted {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.console-warning {
+  color: var(--warning);
+}

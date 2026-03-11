@@ -1,0 +1,130 @@
+.qu-viz {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+}
+
+.qu-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--qu-color);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.qu-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 500px;
+}
+
+.qu-label {
+  font-size: 10px;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+}
+.qu-label.front { color: var(--qu-color); }
+.qu-label.rear { color: var(--accent); }
+
+.qu-row {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 0;
+  border: 2px solid var(--border-light);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-secondary);
+  max-width: 100%;
+}
+
+.qu-row.empty {
+  border-style: dashed;
+}
+
+.qu-open-bracket {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  font-size: 20px;
+  color: var(--border-light);
+  font-family: 'JetBrains Mono', monospace;
+  background: var(--bg-tertiary);
+}
+
+.qu-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: queueEnter 0.25s ease;
+  border-left: none;
+  border-right: none;
+  transition: background 0.2s;
+}
+
+.qu-node.front {
+  background: color-mix(in srgb, var(--qu-color) 8%, transparent);
+}
+
+.qu-node.rear {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+@keyframes queueEnter {
+  from { opacity: 0; transform: translateX(8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.qu-node-val {
+  padding: 10px 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.qu-sep {
+  width: 8px;
+  height: auto;
+  align-self: stretch;
+}
+
+.qu-empty-msg {
+  padding: 14px 20px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.qu-arrows {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 500px;
+}
+
+.qu-arrow-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.qu-legend {
+  display: flex;
+  justify-content: center;
+}
+
+.legend-tag {
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+.legend-tag.fifo {
+  background: var(--success-dim);
+  color: var(--qu-color);
+  font-weight: 600;
+}

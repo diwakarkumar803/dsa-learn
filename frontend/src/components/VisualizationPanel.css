@@ -1,0 +1,48 @@
+.viz-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+.viz-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.viz-empty-icon {
+  font-size: 40px;
+  opacity: 0.2;
+  line-height: 1;
+}
+
+.viz-empty p {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.viz-hint {
+  color: var(--error) !important;
+  font-size: 12px !important;
+}
+
+.viz-sub {
+  color: var(--text-muted) !important;
+  font-size: 12px !important;
+}
+
+.viz-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 20px;
+}
